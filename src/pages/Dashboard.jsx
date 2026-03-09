@@ -3,14 +3,14 @@ import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { collection, query, where, getDocs, orderBy, deleteDoc, doc } from 'firebase/firestore';
 import { db, auth } from '../firebase';
-import { FaBookOpen, FaTrash, FaPlus } from 'react-icons/fa';
+import {  FaTrash, FaPlus } from 'react-icons/fa';
 import '../styles/Dashboard.css';
 
 const Dashboard = () => {
   const navigate = useNavigate();
   const [entries, setEntries] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [message, setMessage] = useState('');
+  // const [message, setMessage] = useState('');
 
   const fetchEntries = async () => {
     try {
@@ -34,7 +34,7 @@ const Dashboard = () => {
       setEntries(entriesList);
     } catch (error) {
       console.error("Error fetching entries:", error);
-      setMessage && setMessage(`Failed to load: ${error.code || error.message}`);
+      // setMessage && setMessage(`Failed to load: ${error.code || error.message}`);
     } finally {
       setLoading(false);
     }

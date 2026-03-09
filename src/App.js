@@ -6,7 +6,7 @@ import Sidebar from './components/Sidebar';
 import Dashboard from './pages/Dashboard';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
-import Landing from './pages/Landing';
+// import Landing from './pages/Landing';
 import NewEntry from './pages/NewEntry';
 import Calendar from './pages/Calendar';
 import EntryDetail from './pages/EntryDetail';
